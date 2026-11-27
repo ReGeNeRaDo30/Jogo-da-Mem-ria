@@ -9,7 +9,7 @@
 
 ## Link do Game
 
-- https://regenerado30.github.io/Jogo-da-Mem-ria/pages/game.html
+- https://regenerado30.github.io/Jogo-da-Mem-ria/
 
 ## Imagens do Game
 <img width="360" height="450" alt="back" src="https://github.com/user-attachments/assets/50882eaa-cdba-4cf2-8974-a87b06f647ec" />
